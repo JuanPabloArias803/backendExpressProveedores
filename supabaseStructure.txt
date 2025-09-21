@@ -1,0 +1,9 @@
+create table public.proveedores (
+  id_proveedor integer generated always as identity not null,
+  nombre character varying(100) not null,
+  telefono character varying(15) null,
+  email character varying(100) not null,
+  direccion text null,
+  constraint proveedores_pkey primary key (id_proveedor),
+  constraint proveedores_email_key unique (email)
+) TABLESPACE pg_default;
